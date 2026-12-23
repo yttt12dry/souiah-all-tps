@@ -1,0 +1,6 @@
+a=int(input("saisir ton nom:"))
+c=int(input("saisir ton prenom:"))
+b=int(input("saisir ton age:"))
+print("ton nom est:",a)
+print("ton prenom est:",c)
+print("ton age est:",b)

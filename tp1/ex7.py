@@ -3,4 +3,4 @@ b=int(input("b="))
 c=a
 a=b
 b=c
-print("a={} et b={}".format(a,b))
+print("a=",a ,"et" ,"b=",b)
